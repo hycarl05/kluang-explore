@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tempat aku belajar: Haikal</title>
+  <meta name="description" content="Peta 3D tiga tempat Haikal pernah belajar: Sekolah Tinggi Kluang, Kolej Matrikulasi Johor dan Universiti Pendidikan Sultan Idris.">
+  <meta name="theme-color" content="#131c5c">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index--uc17pA4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-dbMWtc1l.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#peta">Haikal <span>Tempat aku belajar</span></a>
+    <nav class="tabs" aria-label="Utama">
+      <button type="button" data-go="semua" aria-current="true">Peta</button>
+      <button type="button" data-go="stk" aria-label="Sekolah Tinggi Kluang"><span class="long">Sekolah Tinggi Kluang</span><span class="short">STK</span></button>
+      <button type="button" data-go="kmj" aria-label="Kolej Matrikulasi Johor"><span class="long">Kolej Matrikulasi Johor</span><span class="short">KMJ</span></button>
+      <button type="button" data-go="upsi" aria-label="Universiti Pendidikan Sultan Idris"><span class="long">Universiti Pendidikan Sultan Idris</span><span class="short">UPSI</span></button>
+      <a href="#tentang">Tentang</a>
+    </nav>
+    <div class="search">
+      <label class="hide" for="cari">Cari tempat</label>
+      <input id="cari" type="search" placeholder="Cari tempat" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hasil" aria-autocomplete="list">
+      <ul id="hasil" role="listbox" aria-label="Hasil carian" hidden></ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="peta" class="map" aria-label="Peta 3D">
+      <canvas id="dunia" tabindex="0" aria-label="Model 3D tiga tempat belajar. Guna kekunci anak panah untuk bergerak. Semua tempat juga ada dalam panel dan carian."></canvas>
+      <div id="pin" class="pins"></div>
+
+      <div id="muat" class="loading" role="status">
+        <p id="muat-teks">Membuka peta</p>
+        <progress id="muat-bar" max="1" value="0.05" aria-label="Kemajuan memuatkan peta"></progress>
+      </div>
+
+      <aside id="panel" class="panel" aria-live="polite" aria-label="Maklumat tempat"></aside>
+
+      <div class="chips" role="group" aria-label="Tapis tempat" id="tapis"></div>
+
+      <div class="tools" role="group" aria-label="Kawalan peta">
+        <button type="button" data-tool="in" aria-label="Zum masuk" title="Zum masuk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button type="button" data-tool="out" aria-label="Zum keluar" title="Zum keluar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" data-tool="turn" aria-label="Pusingkan peta" title="Pusingkan peta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.2-5.1M19 3v5h-5"/></svg></button>
+        <button type="button" data-tool="top" aria-label="Pandangan dari atas" title="Pandangan dari atas" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 12h16M12 5v14"/></svg></button>
+        <button type="button" data-tool="pause" aria-label="Jeda pergerakan" title="Jeda pergerakan" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      </div>
+    </section>
+
+    <section id="tentang" class="about" aria-labelledby="tentang-tajuk"></section>
+  </main>
+
+</body>
+</html>
